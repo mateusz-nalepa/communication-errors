@@ -4,9 +4,10 @@
 Metrics related to `http.server` or `http.client` response times may be misleading.
 Please use this starter from Allegro :D 
 
-https://github.com/allegro/queue-wait-time-spring-boot-starter
-AND
-https://github.com/mateusz-nalepa/cpu-io-queues-can-be-everywhere
+- Starter
+  - https://github.com/allegro/queue-wait-time-spring-boot-starter
+- Repo with more details and usage
+  - https://github.com/mateusz-nalepa/cpu-io-queues-can-be-everywhere
 
 #### http.server response time
 ```txt
