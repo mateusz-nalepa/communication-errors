@@ -1,3 +1,10 @@
 spring:
   application:
     name: communicationerrors
+
+clients:
+  offer-store-client:
+    name: offer-store
+    base-url: http://offer-store
+    connect-timeout: 100ms
+    read-timeout: 200ms

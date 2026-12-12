@@ -19,14 +19,4 @@ object WireMockRunner {
         }
     }
 
-    fun reset() {
-        wireMockServer.resetAll()
-    }
-
-    fun stop() {
-        if (wireMockServer.isRunning) {
-            wireMockServer.stop()
-        }
-    }
-
 }
